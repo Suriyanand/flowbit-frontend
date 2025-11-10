@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///D:/interview_things/project_assignment/flowbot.ai/task1-dashboard-starter/app/api/cash-outflow/route.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\n\nexport async function GET() {\n  const data = [\n    { date: '2025-10-06', outflow: 45000 },\n    { date: '2025-10-13', outflow: 52000 },\n    { date: '2025-10-20', outflow: 61000 },\n    { date: '2025-10-27', outflow: 70000 },\n    { date: '2025-11-03', outflow: 68000 },\n  ];\n  return NextResponse.json(data);\n}\n"],"names":[],"mappings":";;;;AAAA;;AAEO,eAAe;IACpB,MAAM,OAAO;QACX;YAAE,MAAM;YAAc,SAAS;QAAM;QACrC;YAAE,MAAM;YAAc,SAAS;QAAM;QACrC;YAAE,MAAM;YAAc,SAAS;QAAM;QACrC;YAAE,MAAM;YAAc,SAAS;QAAM;QACrC;YAAE,MAAM;YAAc,SAAS;QAAM;KACtC;IACD,OAAO,gJAAY,CAAC,IAAI,CAAC;AAC3B","debugId":null}}]
+}

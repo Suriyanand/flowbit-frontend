@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///D:/interview_things/project_assignment/flowbot.ai/task1-dashboard-starter/app/api/vendors/top10/route.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\n\nexport async function GET() {\n  const data = [\n    { vendor: 'Acme Corp', spend: 325000 },\n    { vendor: 'Globex', spend: 290000 },\n    { vendor: 'Umbrella', spend: 240000 },\n    { vendor: 'Initech', spend: 220000 },\n    { vendor: 'Stark Industries', spend: 210000 },\n    { vendor: 'Wonka', spend: 175000 },\n    { vendor: 'Hooli', spend: 168000 },\n    { vendor: 'Vehement', spend: 150000 },\n    { vendor: 'Oscorp', spend: 142000 },\n    { vendor: 'Soylent', spend: 138000 },\n  ];\n  return NextResponse.json(data);\n}\n"],"names":[],"mappings":";;;;AAAA;;AAEO,eAAe;IACpB,MAAM,OAAO;QACX;YAAE,QAAQ;YAAa,OAAO;QAAO;QACrC;YAAE,QAAQ;YAAU,OAAO;QAAO;QAClC;YAAE,QAAQ;YAAY,OAAO;QAAO;QACpC;YAAE,QAAQ;YAAW,OAAO;QAAO;QACnC;YAAE,QAAQ;YAAoB,OAAO;QAAO;QAC5C;YAAE,QAAQ;YAAS,OAAO;QAAO;QACjC;YAAE,QAAQ;YAAS,OAAO;QAAO;QACjC;YAAE,QAAQ;YAAY,OAAO;QAAO;QACpC;YAAE,QAAQ;YAAU,OAAO;QAAO;QAClC;YAAE,QAAQ;YAAW,OAAO;QAAO;KACpC;IACD,OAAO,gJAAY,CAAC,IAAI,CAAC;AAC3B","debugId":null}}]
+}

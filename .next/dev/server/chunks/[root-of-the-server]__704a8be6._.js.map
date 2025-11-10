@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///D:/interview_things/project_assignment/flowbot.ai/task1-dashboard-starter/app/api/category-spend/route.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\n\nexport async function GET() {\n  const data = [\n    { category: 'Software', spend: 520000 },\n    { category: 'Hardware', spend: 410000 },\n    { category: 'Marketing', spend: 260000 },\n    { category: 'Logistics', spend: 180000 },\n    { category: 'Services', spend: 150000 },\n  ];\n  return NextResponse.json(data);\n}\n"],"names":[],"mappings":";;;;AAAA;;AAEO,eAAe;IACpB,MAAM,OAAO;QACX;YAAE,UAAU;YAAY,OAAO;QAAO;QACtC;YAAE,UAAU;YAAY,OAAO;QAAO;QACtC;YAAE,UAAU;YAAa,OAAO;QAAO;QACvC;YAAE,UAAU;YAAa,OAAO;QAAO;QACvC;YAAE,UAAU;YAAY,OAAO;QAAO;KACvC;IACD,OAAO,gJAAY,CAAC,IAAI,CAAC;AAC3B","debugId":null}}]
+}
